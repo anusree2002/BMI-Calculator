@@ -1,0 +1,250 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.image {
+  position: relative;
+  width: 100%;
+  height: 726px;
+  overflow: hidden;
+}
+
+.bg-img {
+  width: 101%;
+  height: 726px;
+  margin-left: -8px;
+  margin-right: -8px;
+  margin-top: -8px;
+  object-fit: cover;
+}
+
+.overlay-img {
+  position: absolute;
+  top: 3%; 
+  left: 5%;
+  width: 90%;  
+  height: 93%;
+  
+}
+
+
+.container {
+  position: absolute;
+  top: 80px; 
+  left: 7%;
+  color: #fff;
+  padding: 15px 25px;
+  border-radius: 8px;
+  z-index: 2; /* above both images */
+  width: 25%;
+}
+/* .data {
+  position: absolute;
+  top: 85%; 
+  color: black;
+  padding: 15px 25px;
+  border-radius: 8px;
+  background-color: #00ff99;
+  left: 3.5%;
+  height: 80px;
+} */
+
+
+.gen {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 18px;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+input[type="radio"] {
+  display: none; /* hide the real radio button */
+}
+
+input[type="radio"]:checked + .gen {
+  background: #00ff99; /* highlight selected option */
+  color: #000000;
+  border-color: #6cf2bc;
+}
+label{
+    font-size: large;
+}
+
+.fii{
+    width: 100px;
+    height: 40px;
+    font-size: large;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #ffff;
+    background-color: #00000000;
+    
+}
+
+button.sub {
+  margin: 12px;
+  height: 50px;
+  width: 120px;
+  border-radius: 10px;
+  background: #232323;
+  justify-content: center;
+  align-items: center;
+  box-shadow: -5px -5px 15px #444, 5px 5px 15px #222, inset 5px 5px 10px #444,
+    inset -5px -5px 10px #222;
+  font-family: "Damion", cursive;
+  cursor: pointer;
+  border: none;
+  font-size: 16px;
+  color: rgb(233, 233, 233);
+  transition: 500ms;
+}
+
+button.sub:hover {
+  box-shadow: -5px -5px 15px #444, 5px 5px 15px #222, inset 5px 5px 10px #222,
+    inset -5px -5px 10px #444;
+  color: #d6d6d6;
+  transition: 500ms;
+}
+
+
+.slider-container {
+      margin: 20px 0;
+    }
+
+    .label1 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    input[type=range] {
+      -webkit-appearance: none;
+      width: 80%;
+      height: 6px;
+      background: #00ff99;
+      border-radius: 5px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      height: 25px;
+      width: 25px;
+      border-radius: 50%;
+      background: white;
+      border: 2px solid #00ff99;
+      cursor: pointer;
+    }
+
+    .value {
+      font-size: 20px;
+      margin-top: 8px;
+    }
+
+    button.bb {
+      background: #00ff99;
+      border: none;
+      padding: 12px 20px;
+      font-size: 18px;
+      margin-top: 20px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+
+
+.input-container {
+  position: relative;
+}
+
+/* Input field */
+.input-field {
+  display: block;
+  width: 75%;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-bottom: 2px solid #00ff99;
+  outline: none;
+  background-color: transparent;
+  margin-top: 20px;
+}
+
+/* Input label */
+.input-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0);
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+/* Input highlight */
+.input-highlight {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+/* Input field:focus styles */
+.input-field:focus + .input-label {
+  top: -20px;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.input-field:focus + .input-label + .input-highlight {
+  width: 82%;
+}
+ /*  */
+    .final {
+  position: absolute;
+  top: 85%;
+  background-color: #000000;
+  width: 100%;
+  display: none;
+  text-align: center;   /* ✅ add this */
+}
+
+    #result {
+
+      left: 30%;
+      margin-top: 20px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: white;
+      font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .meter {
+ 
+      height: 20px;
+      background: #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-top: 10px;
+      width: 50%;
+      margin-left: 25%;
+ 
+  }
+    .bar {
+      height: 100%;
+      width: 0%;
+      transition: width 0.5s ease-in-out;
+    }
+    .underweight { background: #00bfff; }
+    .normal { background: #4CAF50; }
+    .overweight { background: #ffc107; }
+    .obese { background: #ff5722; }
+    .severely-obese { background: #d32f2f; }
